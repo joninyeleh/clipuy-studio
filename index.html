@@ -1,1 +1,113 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Clipuy Studio</title></head><body><h1>Clipuy Studio</h1><p>Personal desktop tool to prepare and publish the owner's own short videos to TikTok.</p><p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipuy Studio — Personal TikTok Video Publishing Tool</title>
+<meta name="description" content="Clipuy Studio is a personal desktop tool that helps its owner prepare, review, and publish the owner's own short videos to TikTok using the official TikTok Login Kit and Content Posting API.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#0b0b12;--panel:#151522;--panel2:#1c1c2e;--text:#f4f4f8;--muted:#b9b9c9;--accent:#fe2c55;--accent2:#25f4ee;--line:#2a2a3f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a1030 0,transparent 60%),radial-gradient(800px 500px at -10% 20%,#062a2e 0,transparent 55%),var(--bg);color:var(--text);line-height:1.65}
+header{position:sticky;top:0;background:rgba(11,11,18,.9);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:14px}
+.nav img{width:44px;height:44px;border-radius:11px}.brand{font-weight:800;font-size:20px}
+.nav nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}.nav a{color:var(--muted);text-decoration:none;font-weight:600}
+main{max-width:1080px;margin:auto;padding:56px 22px 30px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:center}
+.eyebrow{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--accent2);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:18px 0}h1 span{color:var(--accent)}
+.lead{font-size:19px;color:var(--muted);max-width:640px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:800}
+.btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:28px}
+.card img.big{width:150px;height:150px;border-radius:34px;display:block;margin:4px auto 18px}
+.card h2{text-align:center;margin:0 0 8px}.card p{color:var(--muted);text-align:center}
+section{margin-top:74px}h2.section{font-size:32px;margin:0 0 10px}.sub{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.feature{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.feature .num{width:38px;height:38px;border-radius:11px;background:rgba(254,44,85,.16);color:#ff7a97;display:grid;place-items:center;font-weight:900}
+.feature h3{margin:16px 0 8px}.feature p{color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step b{color:var(--accent2)}.step p{color:var(--muted)}
+.scope{width:100%;border-collapse:collapse;margin-top:24px;background:var(--panel);border:1px solid var(--line)}
+.scope th,.scope td{text-align:left;padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.scope th{background:var(--panel2)}.scope td{color:var(--muted)}.scope code{color:#fff;background:#26263a;padding:2px 7px;border-radius:6px}
+footer{border-top:1px solid var(--line);margin-top:80px}
+.foot{max-width:1080px;margin:auto;padding:30px 22px 44px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:var(--muted)}
+.foot img{width:34px;height:34px;border-radius:9px}.foot a{color:var(--muted)}.foot .links{margin-left:auto;display:flex;gap:18px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.nav nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<img src="icon.png" alt="Clipuy Studio app icon"><div class="brand">Clipuy Studio</div>
+<nav><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#api-use">TikTok API use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
+<main>
+<div class="hero">
+<div>
+<span class="eyebrow">Personal desktop publishing tool</span>
+<h1>Prepare and publish your own short videos to <span>TikTok</span>, with review at every step.</h1>
+<p class="lead">Clipuy Studio is a personal desktop tool used by its owner to prepare short-form videos, review captions and settings, and publish the owner's own content to the owner's TikTok account through the official TikTok Login Kit and Content Posting API.</p>
+<div class="cta"><a class="btn primary" href="#how-it-works">See how it works</a><a class="btn ghost" href="#api-use">TikTok API use</a></div>
+</div>
+<div class="card">
+<img class="big" src="icon.png" alt="Clipuy Studio app icon">
+<h2>Clipuy Studio</h2>
+<p>One owner. One TikTok account. No public sign-up, no third-party posting, and no automated engagement.</p>
+</div>
+</div>
+
+<section id="features">
+<h2 class="section">What Clipuy Studio does</h2>
+<p class="sub">The tool covers the practical steps between a finished video file on the owner's computer and a reviewed post on the owner's TikTok profile.</p>
+<div class="grid">
+<div class="feature"><div class="num">1</div><h3>Verify the account</h3><p>Login Kit confirms the owner is publishing to the correct TikTok account before any upload begins.</p></div>
+<div class="feature"><div class="num">2</div><h3>Send to Drafts</h3><p>Videos can be sent to the TikTok inbox/Drafts first, so the owner can add final touches in the TikTok app and publish manually.</p></div>
+<div class="feature"><div class="num">3</div><h3>Direct Post with review</h3><p>When the owner chooses Direct Post, the caption, hashtags, privacy level, and commercial/AI disclosure settings are reviewed before publishing.</p></div>
+<div class="feature"><div class="num">4</div><h3>Caption preparation</h3><p>Captions and hashtags are prepared in advance and checked for readability, accuracy, and policy compliance.</p></div>
+<div class="feature"><div class="num">5</div><h3>Disclosure controls</h3><p>Commercial content and AI-generated content disclosures are enabled where applicable, following TikTok's content policies.</p></div>
+<div class="feature"><div class="num">6</div><h3>Local-first tokens</h3><p>Authorization tokens are stored locally on the owner's computer and can be revoked at any time in TikTok settings.</p></div>
+</div>
+</section>
+
+<section id="how-it-works">
+<h2 class="section">How it works</h2>
+<p class="sub">Every publish action is initiated and reviewed by the account owner. Clipuy Studio does not post on behalf of other users and does not automate likes, follows, comments, or other engagement.</p>
+<div class="steps">
+<div class="step"><b>Step 1 — Authorize</b><p>The owner signs in with TikTok Login Kit and grants only the scopes listed below.</p></div>
+<div class="step"><b>Step 2 — Prepare</b><p>The owner selects a finished video file and prepares the caption, hashtags, and disclosure settings.</p></div>
+<div class="step"><b>Step 3 — Review</b><p>The owner checks the caption, privacy level, and disclosure toggles before anything is uploaded.</p></div>
+<div class="step"><b>Step 4 — Publish</b><p>The video is sent to Drafts for manual publishing, or posted directly if the owner explicitly chooses Direct Post.</p></div>
+</div>
+</section>
+
+<section id="api-use">
+<h2 class="section">TikTok API use</h2>
+<p class="sub">Clipuy Studio uses only the following TikTok products and scopes, each for a specific owner-controlled purpose.</p>
+<table class="scope">
+<tr><th>Product / scope</th><th>How Clipuy Studio uses it</th></tr>
+<tr><td>Login Kit<br><code>user.info.basic</code></td><td>Confirm the identity of the owner's TikTok account so videos are never uploaded to the wrong account.</td></tr>
+<tr><td>Content Posting API<br><code>video.upload</code></td><td>Upload the owner's finished video files to the owner's TikTok inbox/Drafts for final review in the TikTok app.</td></tr>
+<tr><td>Content Posting API — Direct Post<br><code>video.publish</code></td><td>Publish a reviewed video directly to the owner's profile with the caption, privacy level, and commercial/AI disclosures the owner selected.</td></tr>
+</table>
+</section>
+
+<section>
+<h2 class="section">About this tool</h2>
+<p class="sub">Clipuy Studio is a personal project, not a public service. There is no public registration, no user database, and no collection of other people's data. The owner is responsible for all content published through the tool and for complying with TikTok's Terms of Service and Community Guidelines.</p>
+<p class="sub">Questions about Clipuy Studio: <a href="mailto:joninyeleh@gmail.com" style="color:var(--accent2)">joninyeleh@gmail.com</a></p>
+</section>
+</main>
+<footer><div class="foot">
+<img src="icon.png" alt="Clipuy Studio app icon">
+<span><strong style="color:#fff">Clipuy Studio</strong> — personal TikTok video publishing tool.</span>
+<div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:joninyeleh@gmail.com">Contact</a></div>
+</div></footer>
+</body>
+</html>
